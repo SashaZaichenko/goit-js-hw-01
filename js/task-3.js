@@ -1,8 +1,7 @@
-function getShippingMessage(country, price, deliveryFee) {
-  const totalPrice = price + deliveryFee;
-  return `Shipping to ${country} will cost ${totalPrice} credits`;
+function getElementWidth(content, padding, border) {
+  return content + padding * 2 + border * 2;
 }
 
-console.log(getShippingMessage("Australia", 120, 50));
-console.log(getShippingMessage("Germany", 80, 20));
-console.log(getShippingMessage("Sweden", 100, 20));
+console.log(getElementWidth(50, 8, 4));
+console.log(getElementWidth(60, 12, 8.5));
+console.log(getElementWidth(200, 0, 0));

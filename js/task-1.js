@@ -1,7 +1,8 @@
-function getElementWidth(content, padding, border) {
-  return content + padding * 2 + border * 2;
+function makeTransaction(quantity, pricePerDroid) {
+  const totalPrice = quantity * pricePerDroid;
+  return `You ordered ${quantity} droids worth ${totalPrice} credits!`;
 }
 
-console.log(getElementWidth(50, 8, 4));
-console.log(getElementWidth(60, 12, 8.5));
-console.log(getElementWidth(200, 0, 0));
+console.log(makeTransaction(5, 3000));
+console.log(makeTransaction(3, 1000));
+console.log(makeTransaction(10, 500));
